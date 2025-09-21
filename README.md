@@ -123,4 +123,4 @@ MIT License
 ---
 
 **Authors:**  
-- See code comments for contributors.
+- [Savya Mishra](https://github.com/Savya2105)
